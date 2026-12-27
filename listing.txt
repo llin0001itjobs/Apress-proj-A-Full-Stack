@@ -1,0 +1,803 @@
+.:
+total 44
+drwxrwxr-x  5 llin0406 llin0406 4096 Dec 26 18:11 .
+drwxrwxr-x 14 llin0406 llin0406 4096 Dec 26 16:31 ..
+-rw-rw-r--  1 llin0406 llin0406   71 Dec 26 16:18 .env
+-rw-rw-r--  1 llin0406 llin0406   19 Dec 26 10:05 .gitignore
+-rw-rw-r--  1 llin0406 llin0406  217 Dec 26 15:27 .project
+drwxrwxr-x  3 llin0406 llin0406 4096 Dec 26 18:08 fullstack-app
+-rw-rw-r--  1 llin0406 llin0406    0 Dec 26 18:11 listing.txtxt
+-rw-rw-r--  1 llin0406 llin0406  307 Dec 26 15:53 package.json
+-rwxrwxr--  1 llin0406 llin0406   51 Dec 26 15:28 run.sh
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 17:29 src
+-rwxrwxr--  1 llin0406 llin0406  115 Dec 26 15:27 start.sh
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 15:27 test
+
+./fullstack-app:
+total 20
+drwxrwxr-x 3 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 5 llin0406 llin0406 4096 Dec 26 18:11 ..
+drwxrwxr-x 4 llin0406 llin0406 4096 Dec 26 18:08 node_modules
+-rw-rw-r-- 1 llin0406 llin0406 1067 Dec 26 18:08 package-lock.json
+-rw-rw-r-- 1 llin0406 llin0406  328 Dec 26 18:08 package.json
+
+./fullstack-app/node_modules:
+total 20
+drwxrwxr-x 4 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 3 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406  873 Dec 26 18:08 .package-lock.json
+drwxrwxr-x 3 llin0406 llin0406 4096 Dec 26 18:08 @hono
+drwxrwxr-x 3 llin0406 llin0406 4096 Dec 26 18:08 hono
+
+./fullstack-app/node_modules/@hono:
+total 12
+drwxrwxr-x 3 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 4 llin0406 llin0406 4096 Dec 26 18:08 ..
+drwxrwxr-x 3 llin0406 llin0406 4096 Dec 26 18:08 node-server
+
+./fullstack-app/node_modules/@hono/node-server:
+total 32
+drwxrwxr-x 3 llin0406 llin0406  4096 Dec 26 18:08 .
+drwxrwxr-x 3 llin0406 llin0406  4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406  1101 Dec 26 18:08 LICENSE
+-rw-rw-r-- 1 llin0406 llin0406 11400 Dec 26 18:08 README.md
+drwxrwxr-x 3 llin0406 llin0406  4096 Dec 26 18:08 dist
+-rw-rw-r-- 1 llin0406 llin0406  2969 Dec 26 18:08 package.json
+
+./fullstack-app/node_modules/@hono/node-server/dist:
+total 180
+drwxrwxr-x 3 llin0406 llin0406  4096 Dec 26 18:08 .
+drwxrwxr-x 3 llin0406 llin0406  4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406   578 Dec 26 18:08 conninfo.cjs
+-rw-rw-r-- 1 llin0406 llin0406   171 Dec 26 18:08 conninfo.d.cts
+-rw-rw-r-- 1 llin0406 llin0406   171 Dec 26 18:08 conninfo.d.mts
+-rw-rw-r-- 1 llin0406 llin0406   494 Dec 26 18:08 conninfo.mjs
+-rw-rw-r-- 1 llin0406 llin0406   202 Dec 26 18:08 constants-4e393baa.cjs
+-rw-rw-r-- 1 llin0406 llin0406   113 Dec 26 18:08 constants-4e393baa.mjs
+-rw-rw-r-- 1 llin0406 llin0406  1179 Dec 26 18:08 early-hints.cjs
+-rw-rw-r-- 1 llin0406 llin0406   518 Dec 26 18:08 early-hints.d.cts
+-rw-rw-r-- 1 llin0406 llin0406   518 Dec 26 18:08 early-hints.d.mts
+-rw-rw-r-- 1 llin0406 llin0406  1096 Dec 26 18:08 early-hints.mjs
+-rw-rw-r-- 1 llin0406 llin0406 48440 Dec 26 18:08 index.cjs
+-rw-rw-r-- 1 llin0406 llin0406  3892 Dec 26 18:08 index.d.cts
+-rw-rw-r-- 1 llin0406 llin0406  3892 Dec 26 18:08 index.d.mts
+-rw-rw-r-- 1 llin0406 llin0406 48143 Dec 26 18:08 index.mjs
+-rw-rw-r-- 1 llin0406 llin0406  5794 Dec 26 18:08 serve-static.cjs
+-rw-rw-r-- 1 llin0406 llin0406   728 Dec 26 18:08 serve-static.d.cts
+-rw-rw-r-- 1 llin0406 llin0406   728 Dec 26 18:08 serve-static.d.mts
+-rw-rw-r-- 1 llin0406 llin0406  5585 Dec 26 18:08 serve-static.mjs
+drwxrwxr-x 2 llin0406 llin0406  4096 Dec 26 18:08 utils
+
+./fullstack-app/node_modules/@hono/node-server/dist/utils:
+total 40
+drwxrwxr-x 2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 3 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406  328 Dec 26 18:08 response.cjs
+-rw-rw-r-- 1 llin0406 llin0406   53 Dec 26 18:08 response.d.cts
+-rw-rw-r-- 1 llin0406 llin0406   53 Dec 26 18:08 response.d.mts
+-rw-rw-r-- 1 llin0406 llin0406  217 Dec 26 18:08 response.mjs
+-rw-rw-r-- 1 llin0406 llin0406 1763 Dec 26 18:08 stream.cjs
+-rw-rw-r-- 1 llin0406 llin0406  162 Dec 26 18:08 stream.d.cts
+-rw-rw-r-- 1 llin0406 llin0406  162 Dec 26 18:08 stream.d.mts
+-rw-rw-r-- 1 llin0406 llin0406 1644 Dec 26 18:08 stream.mjs
+
+./fullstack-app/node_modules/hono:
+total 36
+drwxrwxr-x  3 llin0406 llin0406  4096 Dec 26 18:08 .
+drwxrwxr-x  4 llin0406 llin0406  4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  1101 Dec 26 18:08 LICENSE
+-rw-rw-r--  1 llin0406 llin0406  3668 Dec 26 18:08 README.md
+drwxrwxr-x 11 llin0406 llin0406  4096 Dec 26 18:08 dist
+-rw-rw-r--  1 llin0406 llin0406 12564 Dec 26 18:08 package.json
+
+./fullstack-app/node_modules/hono/dist:
+total 216
+drwxrwxr-x 11 llin0406 llin0406  4096 Dec 26 18:08 .
+drwxrwxr-x  3 llin0406 llin0406  4096 Dec 26 18:08 ..
+drwxrwxr-x  2 llin0406 llin0406  4096 Dec 26 18:08 client
+-rw-rw-r--  1 llin0406 llin0406   947 Dec 26 18:08 compose.d.ts
+-rw-rw-r--  1 llin0406 llin0406  1192 Dec 26 18:08 compose.js
+-rw-rw-r--  1 llin0406 llin0406 16308 Dec 26 18:08 context.d.ts
+-rw-rw-r--  1 llin0406 llin0406  5489 Dec 26 18:08 context.js
+drwxrwxr-x 17 llin0406 llin0406  4096 Dec 26 18:08 helper
+-rw-rw-r--  1 llin0406 llin0406  6183 Dec 26 18:08 hono-base.d.ts
+-rw-rw-r--  1 llin0406 llin0406  5507 Dec 26 18:08 hono-base.js
+-rw-rw-r--  1 llin0406 llin0406   719 Dec 26 18:08 hono.d.ts
+-rw-rw-r--  1 llin0406 llin0406   506 Dec 26 18:08 hono.js
+-rw-rw-r--  1 llin0406 llin0406  1948 Dec 26 18:08 http-exception.d.ts
+-rw-rw-r--  1 llin0406 llin0406   451 Dec 26 18:08 http-exception.js
+-rw-rw-r--  1 llin0406 llin0406  1063 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406   100 Dec 26 18:08 index.js
+drwxrwxr-x  6 llin0406 llin0406  4096 Dec 26 18:08 jsx
+drwxrwxr-x 29 llin0406 llin0406  4096 Dec 26 18:08 middleware
+drwxrwxr-x  2 llin0406 llin0406  4096 Dec 26 18:08 preset
+drwxrwxr-x  2 llin0406 llin0406  4096 Dec 26 18:08 request
+-rw-rw-r--  1 llin0406 llin0406  8088 Dec 26 18:08 request.d.ts
+-rw-rw-r--  1 llin0406 llin0406  4128 Dec 26 18:08 request.js
+drwxrwxr-x  7 llin0406 llin0406  4096 Dec 26 18:08 router
+-rw-rw-r--  1 llin0406 llin0406  2748 Dec 26 18:08 router.d.ts
+-rw-rw-r--  1 llin0406 llin0406   448 Dec 26 18:08 router.js
+-rw-rw-r--  1 llin0406 llin0406 72296 Dec 26 18:08 types.d.ts
+-rw-rw-r--  1 llin0406 llin0406    74 Dec 26 18:08 types.js
+drwxrwxr-x  3 llin0406 llin0406  4096 Dec 26 18:08 utils
+drwxrwxr-x  2 llin0406 llin0406  4096 Dec 26 18:08 validator
+
+./fullstack-app/node_modules/hono/dist/client:
+total 60
+drwxrwxr-x  2 llin0406 llin0406  4096 Dec 26 18:08 .
+drwxrwxr-x 11 llin0406 llin0406  4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406   331 Dec 26 18:08 client.d.ts
+-rw-rw-r--  1 llin0406 llin0406  5007 Dec 26 18:08 client.js
+-rw-rw-r--  1 llin0406 llin0406  1022 Dec 26 18:08 fetch-result-please.d.ts
+-rw-rw-r--  1 llin0406 llin0406  1434 Dec 26 18:08 fetch-result-please.js
+-rw-rw-r--  1 llin0406 llin0406   585 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406   181 Dec 26 18:08 index.js
+-rw-rw-r--  1 llin0406 llin0406 11435 Dec 26 18:08 types.d.ts
+-rw-rw-r--  1 llin0406 llin0406    11 Dec 26 18:08 types.js
+-rw-rw-r--  1 llin0406 llin0406  1596 Dec 26 18:08 utils.d.ts
+-rw-rw-r--  1 llin0406 llin0406  2223 Dec 26 18:08 utils.js
+
+./fullstack-app/node_modules/hono/dist/helper:
+total 68
+drwxrwxr-x 17 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 11 llin0406 llin0406 4096 Dec 26 18:08 ..
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 accepts
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 adapter
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 conninfo
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 cookie
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 css
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 dev
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 factory
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 handler
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 html
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 proxy
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 route
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 ssg
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 streaming
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 testing
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 websocket
+
+./fullstack-app/node_modules/hono/dist/helper/accepts:
+total 24
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 17 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 1038 Dec 26 18:08 accepts.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1870 Dec 26 18:08 accepts.js
+-rw-rw-r--  1 llin0406 llin0406  106 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406   40 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/helper/adapter:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 17 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  589 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1148 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/helper/conninfo:
+total 24
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 17 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  190 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406   11 Dec 26 18:08 index.js
+-rw-rw-r--  1 llin0406 llin0406  642 Dec 26 18:08 types.d.ts
+-rw-rw-r--  1 llin0406 llin0406   11 Dec 26 18:08 types.js
+
+./fullstack-app/node_modules/hono/dist/helper/cookie:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 17 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 1414 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 2469 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/helper/css:
+total 28
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 17 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 3007 Dec 26 18:08 common.d.ts
+-rw-rw-r--  1 llin0406 llin0406 6167 Dec 26 18:08 common.js
+-rw-rw-r--  1 llin0406 llin0406 2390 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 4078 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/helper/dev:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 17 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  562 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1685 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/helper/factory:
+total 24
+drwxrwxr-x  2 llin0406 llin0406  4096 Dec 26 18:08 .
+drwxrwxr-x 17 llin0406 llin0406  4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 11472 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406   969 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/helper/handler:
+total 48
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 17 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 1465 Dec 26 18:08 compose-handlers.d.ts
+-rw-rw-r--  1 llin0406 llin0406  729 Dec 26 18:08 compose-handlers.js
+-rw-rw-r--  1 llin0406 llin0406 9205 Dec 26 18:08 define-handler.d.ts
+-rw-rw-r--  1 llin0406 llin0406 3866 Dec 26 18:08 define-handler.js
+-rw-rw-r--  1 llin0406 llin0406  689 Dec 26 18:08 define-middleware.d.ts
+-rw-rw-r--  1 llin0406 llin0406  125 Dec 26 18:08 define-middleware.js
+-rw-rw-r--  1 llin0406 llin0406  430 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406  230 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/helper/html:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 17 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  253 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1373 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/helper/proxy:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 17 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 2767 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 2808 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/helper/route:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 17 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 2410 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1517 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/helper/ssg:
+total 56
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 17 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 1001 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406  655 Dec 26 18:08 index.js
+-rw-rw-r--  1 llin0406 llin0406 1160 Dec 26 18:08 middleware.d.ts
+-rw-rw-r--  1 llin0406 llin0406  833 Dec 26 18:08 middleware.js
+-rw-rw-r--  1 llin0406 llin0406  892 Dec 26 18:08 plugins.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1108 Dec 26 18:08 plugins.js
+-rw-rw-r--  1 llin0406 llin0406 3813 Dec 26 18:08 ssg.d.ts
+-rw-rw-r--  1 llin0406 llin0406 9101 Dec 26 18:08 ssg.js
+-rw-rw-r--  1 llin0406 llin0406  673 Dec 26 18:08 utils.d.ts
+-rw-rw-r--  1 llin0406 llin0406 3041 Dec 26 18:08 utils.js
+
+./fullstack-app/node_modules/hono/dist/helper/streaming:
+total 48
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 17 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  269 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406  192 Dec 26 18:08 index.js
+-rw-rw-r--  1 llin0406 llin0406  568 Dec 26 18:08 sse.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1955 Dec 26 18:08 sse.js
+-rw-rw-r--  1 llin0406 llin0406  265 Dec 26 18:08 stream.d.ts
+-rw-rw-r--  1 llin0406 llin0406  788 Dec 26 18:08 stream.js
+-rw-rw-r--  1 llin0406 llin0406  269 Dec 26 18:08 text.d.ts
+-rw-rw-r--  1 llin0406 llin0406  346 Dec 26 18:08 text.js
+-rw-rw-r--  1 llin0406 llin0406   50 Dec 26 18:08 utils.d.ts
+-rw-rw-r--  1 llin0406 llin0406  350 Dec 26 18:08 utils.js
+
+./fullstack-app/node_modules/hono/dist/helper/testing:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 17 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  685 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406  331 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/helper/websocket:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 17 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 2650 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1197 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/jsx:
+total 176
+drwxrwxr-x  6 llin0406 llin0406  4096 Dec 26 18:08 .
+drwxrwxr-x 11 llin0406 llin0406  4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  3756 Dec 26 18:08 base.d.ts
+-rw-rw-r--  1 llin0406 llin0406 10620 Dec 26 18:08 base.js
+-rw-rw-r--  1 llin0406 llin0406   416 Dec 26 18:08 children.d.ts
+-rw-rw-r--  1 llin0406 llin0406   506 Dec 26 18:08 children.js
+-rw-rw-r--  1 llin0406 llin0406   584 Dec 26 18:08 components.d.ts
+-rw-rw-r--  1 llin0406 llin0406  6100 Dec 26 18:08 components.js
+-rw-rw-r--  1 llin0406 llin0406   554 Dec 26 18:08 constants.d.ts
+-rw-rw-r--  1 llin0406 llin0406   506 Dec 26 18:08 constants.js
+-rw-rw-r--  1 llin0406 llin0406  2299 Dec 26 18:08 context.d.ts
+-rw-rw-r--  1 llin0406 llin0406  5295 Dec 26 18:08 context.js
+drwxrwxr-x  4 llin0406 llin0406  4096 Dec 26 18:08 dom
+drwxrwxr-x  2 llin0406 llin0406  4096 Dec 26 18:08 hooks
+-rw-rw-r--  1 llin0406 llin0406  5364 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406  1796 Dec 26 18:08 index.js
+drwxrwxr-x  2 llin0406 llin0406  4096 Dec 26 18:08 intrinsic-element
+-rw-rw-r--  1 llin0406 llin0406 30134 Dec 26 18:08 intrinsic-elements.d.ts
+-rw-rw-r--  1 llin0406 llin0406    11 Dec 26 18:08 intrinsic-elements.js
+-rw-rw-r--  1 llin0406 llin0406   260 Dec 26 18:08 jsx-dev-runtime.d.ts
+-rw-rw-r--  1 llin0406 llin0406   394 Dec 26 18:08 jsx-dev-runtime.js
+-rw-rw-r--  1 llin0406 llin0406   609 Dec 26 18:08 jsx-runtime.d.ts
+-rw-rw-r--  1 llin0406 llin0406  1275 Dec 26 18:08 jsx-runtime.js
+drwxrwxr-x  2 llin0406 llin0406  4096 Dec 26 18:08 signal
+-rw-rw-r--  1 llin0406 llin0406  1143 Dec 26 18:08 streaming.d.ts
+-rw-rw-r--  1 llin0406 llin0406  4647 Dec 26 18:08 streaming.js
+-rw-rw-r--  1 llin0406 llin0406  1348 Dec 26 18:08 types.d.ts
+-rw-rw-r--  1 llin0406 llin0406    11 Dec 26 18:08 types.js
+-rw-rw-r--  1 llin0406 llin0406   349 Dec 26 18:08 utils.d.ts
+-rw-rw-r--  1 llin0406 llin0406  4269 Dec 26 18:08 utils.js
+
+./fullstack-app/node_modules/hono/dist/jsx/dom:
+total 124
+drwxrwxr-x 4 llin0406 llin0406  4096 Dec 26 18:08 .
+drwxrwxr-x 6 llin0406 llin0406  4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406  1299 Dec 26 18:08 client.d.ts
+-rw-rw-r-- 1 llin0406 llin0406   975 Dec 26 18:08 client.js
+-rw-rw-r-- 1 llin0406 llin0406   375 Dec 26 18:08 components.d.ts
+-rw-rw-r-- 1 llin0406 llin0406   757 Dec 26 18:08 components.js
+-rw-rw-r-- 1 llin0406 llin0406   194 Dec 26 18:08 context.d.ts
+-rw-rw-r-- 1 llin0406 llin0406  1023 Dec 26 18:08 context.js
+-rw-rw-r-- 1 llin0406 llin0406  2441 Dec 26 18:08 css.d.ts
+-rw-rw-r-- 1 llin0406 llin0406  3428 Dec 26 18:08 css.js
+drwxrwxr-x 2 llin0406 llin0406  4096 Dec 26 18:08 hooks
+-rw-rw-r-- 1 llin0406 llin0406  6092 Dec 26 18:08 index.d.ts
+-rw-rw-r-- 1 llin0406 llin0406  2766 Dec 26 18:08 index.js
+drwxrwxr-x 2 llin0406 llin0406  4096 Dec 26 18:08 intrinsic-element
+-rw-rw-r-- 1 llin0406 llin0406   315 Dec 26 18:08 jsx-dev-runtime.d.ts
+-rw-rw-r-- 1 llin0406 llin0406   387 Dec 26 18:08 jsx-dev-runtime.js
+-rw-rw-r-- 1 llin0406 llin0406   223 Dec 26 18:08 jsx-runtime.d.ts
+-rw-rw-r-- 1 llin0406 llin0406    80 Dec 26 18:08 jsx-runtime.js
+-rw-rw-r-- 1 llin0406 llin0406  2356 Dec 26 18:08 render.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 20610 Dec 26 18:08 render.js
+-rw-rw-r-- 1 llin0406 llin0406  5301 Dec 26 18:08 server.d.ts
+-rw-rw-r-- 1 llin0406 llin0406  1303 Dec 26 18:08 server.js
+-rw-rw-r-- 1 llin0406 llin0406    68 Dec 26 18:08 utils.d.ts
+-rw-rw-r-- 1 llin0406 llin0406   189 Dec 26 18:08 utils.js
+
+./fullstack-app/node_modules/hono/dist/jsx/dom/hooks:
+total 16
+drwxrwxr-x 2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 4 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406 1448 Dec 26 18:08 index.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 1917 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/jsx/dom/intrinsic-element:
+total 24
+drwxrwxr-x 2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 4 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406 1103 Dec 26 18:08 components.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 8317 Dec 26 18:08 components.js
+
+./fullstack-app/node_modules/hono/dist/jsx/hooks:
+total 24
+drwxrwxr-x 2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 6 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406 2719 Dec 26 18:08 index.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 8639 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/jsx/intrinsic-element:
+total 28
+drwxrwxr-x 2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 6 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406  390 Dec 26 18:08 common.d.ts
+-rw-rw-r-- 1 llin0406 llin0406  626 Dec 26 18:08 common.js
+-rw-rw-r-- 1 llin0406 llin0406  728 Dec 26 18:08 components.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 5145 Dec 26 18:08 components.js
+
+./fullstack-app/node_modules/hono/dist/jsx/signal:
+total 20
+drwxrwxr-x 2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 6 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406 3799 Dec 26 18:08 index.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 7194 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware:
+total 116
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 11 llin0406 llin0406 4096 Dec 26 18:08 ..
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 basic-auth
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 bearer-auth
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 body-limit
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 cache
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 combine
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 compress
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 context-storage
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 cors
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 csrf
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 etag
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 ip-restriction
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 jsx-renderer
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 jwk
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 jwt
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 language
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 logger
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 method-not-allowed
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 method-override
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 mount
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 powered-by
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 pretty-json
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 request-id
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 secure-headers
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 serve-static
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 timeout
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 timing
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 trailing-slash
+
+./fullstack-app/node_modules/hono/dist/middleware/basic-auth:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 2709 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 2370 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/bearer-auth:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 3877 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 3650 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/body-limit:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 1265 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1314 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/cache:
+total 20
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 2593 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 6142 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/combine:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 3419 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1963 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/compress:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 1877 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 2691 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/context-storage:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  970 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406  541 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/cors:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 2219 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 2577 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/csrf:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 3168 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1971 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/etag:
+total 24
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  202 Dec 26 18:08 digest.d.ts
+-rw-rw-r--  1 llin0406 llin0406 2077 Dec 26 18:08 digest.js
+-rw-rw-r--  1 llin0406 llin0406 1661 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1808 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/ip-restriction:
+total 20
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 2338 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 4555 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/jsx-renderer:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 2622 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1759 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/jwk:
+total 24
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  207 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406   32 Dec 26 18:08 index.js
+-rw-rw-r--  1 llin0406 llin0406 2950 Dec 26 18:08 jwk.d.ts
+-rw-rw-r--  1 llin0406 llin0406 3326 Dec 26 18:08 jwk.js
+
+./fullstack-app/node_modules/hono/dist/middleware/jwt:
+total 24
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  343 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406  197 Dec 26 18:08 index.js
+-rw-rw-r--  1 llin0406 llin0406 2924 Dec 26 18:08 jwt.d.ts
+-rw-rw-r--  1 llin0406 llin0406 3132 Dec 26 18:08 jwt.js
+
+./fullstack-app/node_modules/hono/dist/middleware/language:
+total 28
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  468 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406  119 Dec 26 18:08 index.js
+-rw-rw-r--  1 llin0406 llin0406 4011 Dec 26 18:08 language.d.ts
+-rw-rw-r--  1 llin0406 llin0406 4646 Dec 26 18:08 language.js
+
+./fullstack-app/node_modules/hono/dist/middleware/logger:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  632 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1099 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/method-not-allowed:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 1632 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 2269 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/method-override:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 1409 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 3291 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/mount:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 2001 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1186 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/powered-by:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  686 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406  228 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/pretty-json:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  980 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406  768 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/request-id:
+total 24
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  222 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406   45 Dec 26 18:08 index.js
+-rw-rw-r--  1 llin0406 llin0406 1185 Dec 26 18:08 request-id.d.ts
+-rw-rw-r--  1 llin0406 llin0406  482 Dec 26 18:08 request-id.js
+
+./fullstack-app/node_modules/hono/dist/middleware/secure-headers:
+total 40
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  337 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406   60 Dec 26 18:08 index.js
+-rw-rw-r--  1 llin0406 llin0406 1981 Dec 26 18:08 permissions-policy.d.ts
+-rw-rw-r--  1 llin0406 llin0406   11 Dec 26 18:08 permissions-policy.js
+-rw-rw-r--  1 llin0406 llin0406 5929 Dec 26 18:08 secure-headers.d.ts
+-rw-rw-r--  1 llin0406 llin0406 5746 Dec 26 18:08 secure-headers.js
+
+./fullstack-app/node_modules/hono/dist/middleware/serve-static:
+total 24
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 1243 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 2644 Dec 26 18:08 index.js
+-rw-rw-r--  1 llin0406 llin0406  248 Dec 26 18:08 path.d.ts
+-rw-rw-r--  1 llin0406 llin0406  469 Dec 26 18:08 path.js
+
+./fullstack-app/node_modules/hono/dist/middleware/timeout:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 1071 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406  643 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/middleware/timing:
+total 28
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  285 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406   79 Dec 26 18:08 index.js
+-rw-rw-r--  1 llin0406 llin0406 4099 Dec 26 18:08 timing.d.ts
+-rw-rw-r--  1 llin0406 llin0406 2774 Dec 26 18:08 timing.js
+
+./fullstack-app/node_modules/hono/dist/middleware/trailing-slash:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 29 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406 2889 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1541 Dec 26 18:08 index.js
+
+./fullstack-app/node_modules/hono/dist/preset:
+total 24
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 11 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  382 Dec 26 18:08 quick.d.ts
+-rw-rw-r--  1 llin0406 llin0406  500 Dec 26 18:08 quick.js
+-rw-rw-r--  1 llin0406 llin0406  383 Dec 26 18:08 tiny.d.ts
+-rw-rw-r--  1 llin0406 llin0406  285 Dec 26 18:08 tiny.js
+
+./fullstack-app/node_modules/hono/dist/request:
+total 16
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 11 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406   53 Dec 26 18:08 constants.d.ts
+-rw-rw-r--  1 llin0406 llin0406   92 Dec 26 18:08 constants.js
+
+./fullstack-app/node_modules/hono/dist/router:
+total 36
+drwxrwxr-x  7 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 11 llin0406 llin0406 4096 Dec 26 18:08 ..
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 linear-router
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 pattern-router
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 reg-exp-router
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 smart-router
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 trie-router
+-rw-rw-r--  1 llin0406 llin0406  192 Dec 26 18:08 utils.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1050 Dec 26 18:08 utils.js
+
+./fullstack-app/node_modules/hono/dist/router/linear-router:
+total 28
+drwxrwxr-x 2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 7 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406  113 Dec 26 18:08 index.d.ts
+-rw-rw-r-- 1 llin0406 llin0406   44 Dec 26 18:08 index.js
+-rw-rw-r-- 1 llin0406 llin0406  235 Dec 26 18:08 router.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 4765 Dec 26 18:08 router.js
+
+./fullstack-app/node_modules/hono/dist/router/pattern-router:
+total 24
+drwxrwxr-x 2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 7 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406  116 Dec 26 18:08 index.d.ts
+-rw-rw-r-- 1 llin0406 llin0406   45 Dec 26 18:08 index.js
+-rw-rw-r-- 1 llin0406 llin0406  236 Dec 26 18:08 router.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 1862 Dec 26 18:08 router.js
+
+./fullstack-app/node_modules/hono/dist/router/reg-exp-router:
+total 56
+drwxrwxr-x 2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 7 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406  272 Dec 26 18:08 index.d.ts
+-rw-rw-r-- 1 llin0406 llin0406  228 Dec 26 18:08 index.js
+-rw-rw-r-- 1 llin0406 llin0406  447 Dec 26 18:08 matcher.d.ts
+-rw-rw-r-- 1 llin0406 llin0406  574 Dec 26 18:08 matcher.js
+-rw-rw-r-- 1 llin0406 llin0406  558 Dec 26 18:08 node.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 3454 Dec 26 18:08 node.js
+-rw-rw-r-- 1 llin0406 llin0406  752 Dec 26 18:08 prepared-router.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 3459 Dec 26 18:08 prepared-router.js
+-rw-rw-r-- 1 llin0406 llin0406  328 Dec 26 18:08 router.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 3335 Dec 26 18:08 router.js
+-rw-rw-r-- 1 llin0406 llin0406  286 Dec 26 18:08 trie.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 1881 Dec 26 18:08 trie.js
+
+./fullstack-app/node_modules/hono/dist/router/smart-router:
+total 24
+drwxrwxr-x 2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 7 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406  110 Dec 26 18:08 index.d.ts
+-rw-rw-r-- 1 llin0406 llin0406   43 Dec 26 18:08 index.js
+-rw-rw-r-- 1 llin0406 llin0406  321 Dec 26 18:08 router.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 1318 Dec 26 18:08 router.js
+
+./fullstack-app/node_modules/hono/dist/router/trie-router:
+total 36
+drwxrwxr-x 2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 7 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406  107 Dec 26 18:08 index.d.ts
+-rw-rw-r-- 1 llin0406 llin0406   42 Dec 26 18:08 index.js
+-rw-rw-r-- 1 llin0406 llin0406  192 Dec 26 18:08 node.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 4882 Dec 26 18:08 node.js
+-rw-rw-r-- 1 llin0406 llin0406  233 Dec 26 18:08 router.d.ts
+-rw-rw-r-- 1 llin0406 llin0406  562 Dec 26 18:08 router.js
+
+./fullstack-app/node_modules/hono/dist/utils:
+total 212
+drwxrwxr-x  3 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 11 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  160 Dec 26 18:08 accept.d.ts
+-rw-rw-r--  1 llin0406 llin0406 5075 Dec 26 18:08 accept.js
+-rw-rw-r--  1 llin0406 llin0406  126 Dec 26 18:08 basic-auth.d.ts
+-rw-rw-r--  1 llin0406 llin0406  593 Dec 26 18:08 basic-auth.js
+-rw-rw-r--  1 llin0406 llin0406 2805 Dec 26 18:08 body.d.ts
+-rw-rw-r--  1 llin0406 llin0406 2680 Dec 26 18:08 body.js
+-rw-rw-r--  1 llin0406 llin0406  498 Dec 26 18:08 buffer.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1497 Dec 26 18:08 buffer.js
+-rw-rw-r--  1 llin0406 llin0406  531 Dec 26 18:08 color.d.ts
+-rw-rw-r--  1 llin0406 llin0406  267 Dec 26 18:08 color.js
+-rw-rw-r--  1 llin0406 llin0406  158 Dec 26 18:08 compress.d.ts
+-rw-rw-r--  1 llin0406 llin0406  761 Dec 26 18:08 compress.js
+-rw-rw-r--  1 llin0406 llin0406  223 Dec 26 18:08 concurrent.d.ts
+-rw-rw-r--  1 llin0406 llin0406  751 Dec 26 18:08 concurrent.js
+-rw-rw-r--  1 llin0406 llin0406  256 Dec 26 18:08 constants.d.ts
+-rw-rw-r--  1 llin0406 llin0406  172 Dec 26 18:08 constants.js
+-rw-rw-r--  1 llin0406 llin0406 1537 Dec 26 18:08 cookie.d.ts
+-rw-rw-r--  1 llin0406 llin0406 5498 Dec 26 18:08 cookie.js
+-rw-rw-r--  1 llin0406 llin0406  523 Dec 26 18:08 crypto.d.ts
+-rw-rw-r--  1 llin0406 llin0406  908 Dec 26 18:08 crypto.js
+-rw-rw-r--  1 llin0406 llin0406  335 Dec 26 18:08 encode.d.ts
+-rw-rw-r--  1 llin0406 llin0406  846 Dec 26 18:08 encode.js
+-rw-rw-r--  1 llin0406 llin0406  358 Dec 26 18:08 filepath.d.ts
+-rw-rw-r--  1 llin0406 llin0406  938 Dec 26 18:08 filepath.js
+-rw-rw-r--  1 llin0406 llin0406  178 Dec 26 18:08 handler.d.ts
+-rw-rw-r--  1 llin0406 llin0406  313 Dec 26 18:08 handler.js
+-rw-rw-r--  1 llin0406 llin0406 6583 Dec 26 18:08 headers.d.ts
+-rw-rw-r--  1 llin0406 llin0406   11 Dec 26 18:08 headers.js
+-rw-rw-r--  1 llin0406 llin0406 1826 Dec 26 18:08 html.d.ts
+-rw-rw-r--  1 llin0406 llin0406 2822 Dec 26 18:08 html.js
+-rw-rw-r--  1 llin0406 llin0406 1186 Dec 26 18:08 http-status.d.ts
+-rw-rw-r--  1 llin0406 llin0406   11 Dec 26 18:08 http-status.js
+-rw-rw-r--  1 llin0406 llin0406 1836 Dec 26 18:08 ipaddr.d.ts
+-rw-rw-r--  1 llin0406 llin0406 7111 Dec 26 18:08 ipaddr.js
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 jwt
+-rw-rw-r--  1 llin0406 llin0406 2474 Dec 26 18:08 mime.d.ts
+-rw-rw-r--  1 llin0406 llin0406 2064 Dec 26 18:08 mime.js
+-rw-rw-r--  1 llin0406 llin0406  147 Dec 26 18:08 mount.d.ts
+-rw-rw-r--  1 llin0406 llin0406 2879 Dec 26 18:08 mount.js
+-rw-rw-r--  1 llin0406 llin0406  817 Dec 26 18:08 stream.d.ts
+-rw-rw-r--  1 llin0406 llin0406 1646 Dec 26 18:08 stream.js
+-rw-rw-r--  1 llin0406 llin0406 4856 Dec 26 18:08 types.d.ts
+-rw-rw-r--  1 llin0406 llin0406   11 Dec 26 18:08 types.js
+-rw-rw-r--  1 llin0406 llin0406 1788 Dec 26 18:08 url.d.ts
+-rw-rw-r--  1 llin0406 llin0406 5964 Dec 26 18:08 url.js
+
+./fullstack-app/node_modules/hono/dist/utils/jwt:
+total 64
+drwxrwxr-x 2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 3 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r-- 1 llin0406 llin0406  863 Dec 26 18:08 index.d.ts
+-rw-rw-r-- 1 llin0406 llin0406  165 Dec 26 18:08 index.js
+-rw-rw-r-- 1 llin0406 llin0406  638 Dec 26 18:08 jwa.d.ts
+-rw-rw-r-- 1 llin0406 llin0406  614 Dec 26 18:08 jwa.js
+-rw-rw-r-- 1 llin0406 llin0406  551 Dec 26 18:08 jws.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 4272 Dec 26 18:08 jws.js
+-rw-rw-r-- 1 llin0406 llin0406 1838 Dec 26 18:08 jwt.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 6298 Dec 26 18:08 jwt.js
+-rw-rw-r-- 1 llin0406 llin0406 2439 Dec 26 18:08 types.d.ts
+-rw-rw-r-- 1 llin0406 llin0406 3612 Dec 26 18:08 types.js
+-rw-rw-r-- 1 llin0406 llin0406  153 Dec 26 18:08 utf8.d.ts
+-rw-rw-r-- 1 llin0406 llin0406  140 Dec 26 18:08 utf8.js
+
+./fullstack-app/node_modules/hono/dist/validator:
+total 32
+drwxrwxr-x  2 llin0406 llin0406 4096 Dec 26 18:08 .
+drwxrwxr-x 11 llin0406 llin0406 4096 Dec 26 18:08 ..
+-rw-rw-r--  1 llin0406 llin0406  210 Dec 26 18:08 index.d.ts
+-rw-rw-r--  1 llin0406 llin0406   44 Dec 26 18:08 index.js
+-rw-rw-r--  1 llin0406 llin0406 1857 Dec 26 18:08 utils.d.ts
+-rw-rw-r--  1 llin0406 llin0406   11 Dec 26 18:08 utils.js
+-rw-rw-r--  1 llin0406 llin0406 2518 Dec 26 18:08 validator.d.ts
+-rw-rw-r--  1 llin0406 llin0406 2498 Dec 26 18:08 validator.js
+
+./src:
+total 24
+drwxrwxr-x 2 llin0406 llin0406 4096 Dec 26 17:29 .
+drwxrwxr-x 5 llin0406 llin0406 4096 Dec 26 18:11 ..
+-rw-rw-r-- 1 llin0406 llin0406 2173 Dec 26 16:20 app.js
+-rw-rw-r-- 1 llin0406 llin0406  832 Dec 26 16:21 app.test.js
+-rw-rw-r-- 1 llin0406 llin0406  865 Dec 26 17:58 db.js
+-rw-rw-r-- 1 llin0406 llin0406  600 Dec 26 16:21 server.js
+
+./test:
+total 12
+drwxrwxr-x 2 llin0406 llin0406 4096 Dec 26 15:27 .
+drwxrwxr-x 5 llin0406 llin0406 4096 Dec 26 18:11 ..
+-rw-rw-r-- 1 llin0406 llin0406  816 Dec 26 10:27 smoke.test.js
